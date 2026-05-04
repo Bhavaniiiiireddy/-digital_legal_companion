@@ -114,7 +114,6 @@ NyayaSaathi Response:
 - Frontend: React.js + Tailwind CSS
 - AI Model: Groq and Ollama
 - Backend: Node.js
-- API: Anthropic Messages API
 - Legal Database: Curated Indian laws and verified resources
 
 ---
@@ -161,14 +160,6 @@ It democratizes justice, reduces dependency on costly consultations, and empower
 
 ---
 
-## Team
-
-Built at SheBUILDS Hackathon 2026.
-
-- D DIVYASHREE
-- P NAGA BHAVYA SREE
-
----
 
 ## Disclaimer
 
